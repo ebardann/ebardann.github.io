@@ -54,5 +54,5 @@ Math also works in titles, because templates use `.Title | .RenderString`.
 ## Remaining placeholder content
 
 - `content/research/example-paper.md` is the real EEG paper despite its filename, but its abstract, `arxiv` and `code` values are placeholders.
-- `content/research/example-project.md`, `content/writing/example-post.md` and `static/papers/example-paper.pdf` are placeholders.
+- `static/papers/example-paper.pdf` is a placeholder.
 - `description` in `hugo.toml` still says "Your Name".
