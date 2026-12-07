@@ -25,7 +25,7 @@ There are no tests or linters. A change is checked by building with no warnings 
 
 **Identity and navigation.** The name shown across the site comes from `title` in `hugo.toml`, not from `content/_index.md`, whose front matter supplies the home page's photo (`image`), `affiliation` and `links` (each with an optional `icon`: `email`, `github`, `linkedin` or `cv`, drawn from `_partials/icon.html`), and whose body is the research statement. Below it, `home.html` lists the three newest dated entries from Research and Writing, including Writing's `external` essays, so undated entries never appear there. The menu is `[[menus.main]]` in `hugo.toml`.
 
-**Research (`content/research/`).** Each file is one entry, but no paper has its own page: `_index.md` cascades `build.render: never` to its children. `layouts/research/section.html` splits them into Papers and Projects on `project: true` and renders each with `_partials/entry.html`. The filename becomes the anchor, `/research/#file-name`, and the body becomes the collapsible abstract.
+**Research (`content/research/`).** Each file is one entry, but no paper has its own page: `_index.md` cascades `build.render: never` to its children. `layouts/research/section.html` splits them into Papers and Projects on `project: true` and renders each with `_partials/entry.html`. The filename becomes the anchor, `/research/#file-name`, and the body becomes the collapsible abstract. Renaming a file changes its anchor, so links shared with the old one will open the Research page without jumping to the entry. The EEG paper is `neurolab.md` (`#neurolab`); its PDF is `static/papers/Geometry_of_a_Mental_Task.pdf` and it has no arXiv entry yet.
 
 **Writing (`content/writing/`).** The list page has two sources, both in `layouts/section.html`. Essays published elsewhere, such as Substack, are `external` entries in the front matter of `_index.md` and render as image cards. Local posts are ordinary files and render as a plain list. Only this section outputs RSS, set in its `_index.md`; `external` entries aren't in the feed.
 
@@ -50,9 +50,3 @@ Math also works in titles, because templates use `.Title | .RenderString`.
 ## Deployment
 
 `.github/workflows/deploy.yml` runs on every push to `main`. It installs a pinned, checksum-verified Hugo, builds with `--panicOnWarning`, so any warning fails the deploy, and takes `baseURL` from `actions/configure-pages`. The repository's Pages source must be set to GitHub Actions.
-
-## Remaining placeholder content
-
-- `content/research/example-paper.md` is the real EEG paper despite its filename. It has no arXiv entry yet; its code is at `ebardann/Neurolab`.
-- `static/papers/example-paper.pdf` is a placeholder.
-- `description` in `hugo.toml` still says "Your Name".
