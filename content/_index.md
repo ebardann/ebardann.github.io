@@ -17,6 +17,6 @@ links:
     url: /cv.pdf
 ---
 
-I'm interested in why neural networks work, what structure they discover, how geometry constrains them, and their ability to represent concepts. Aiming to contribute towards a complete theory of deep learning and solving the intelligence problem.
+I'm interested in why neural networks work, what structure they discover, how geometry constrains them, and their ability to represent concepts. My long-term goal is to help build a mathematicla theory of deep learning.
 
-Currently working on my bachelor's thesis, under prof. Mario Vazquez Corte, on interpretability on AlphaFold 3. Via activation patching, I am looking to connect a specific feature or computational pathway to a selective, reproducible change in final geometry.
+Currently working on my bachelor's thesis, under prof. Mario Vazquez Corte, on interpretability of AlphaFold 3. Via activation patching, I am looking to connect a specific feature or computational pathway to a selective, reproducible change in final geometry.
